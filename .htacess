@@ -1,0 +1,18 @@
+RewriteEngine On
+
+# Redirection vers le dossier pages
+RewriteRule ^$ pages/index.php [L]
+RewriteRule ^(.*)$ pages/$1 [L]
+
+# Sécurité : empêcher l'accès direct aux fichiers sensibles
+<Files ~ "\.(env|log|sql)$">
+    Deny from all
+</Files>
+
+# Protection des dossiers
+Options -Indexes
+
+# Compression GZIP
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript
+</IfModule>

@@ -1,0 +1,26 @@
+# Fichiers de configuration sensibles
+config/database.php
+
+# Fichiers XAMPP
+xampp/
+htdocs/Invest Meet/.htaccess
+
+# Logs
+*.log
+error_log
+
+# Fichiers temporaires
+*.tmp
+*.temp
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Environnements virtuels
+venv/
+env/
+
+# Backup files
+*.bak
+*.backup
